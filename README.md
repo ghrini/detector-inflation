@@ -1,7 +1,7 @@
-# Calibrate Before You Celebrate
+# How Factuality Detectors Misjudge the Gains of Summary Selection and Deletion
 
-Code, detector scores and result files for the paper *Calibrate Before You Celebrate: How Factuality Detectors Misjudge
-the Gains of Summary Selection and Deletion* (Ghrini Sai Jella, 2026).
+Code, detector scores and result files for the paper *How Factuality Detectors Misjudge the Gains of Summary Selection
+and Deletion* (Ghrini Sai Jella, 2026).
 
 Detectors are often used to pick or edit summaries and then to report the improvement. We compare those reported gains
 with gains computed from existing human labels, for best-of-K selection and detect-and-delete.
@@ -88,7 +88,7 @@ AlignScore (MIT) and SummaC (Apache-2.0). Models and datasets keep their own lic
 
 ```bibtex
 @misc{jella2026calibrate,
-  title  = {Calibrate Before You Celebrate: How Factuality Detectors Misjudge the Gains of Summary Selection and Deletion},
+  title  = {How Factuality Detectors Misjudge the Gains of Summary Selection and Deletion},
   author = {Jella, Ghrini Sai},
   year   = {2026},
   url    = {https://github.com/ghrini/detector-inflation}
