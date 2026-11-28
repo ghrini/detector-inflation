@@ -1,0 +1,4 @@
+Qwen judge, prefix-cached vs full prompt on 120 pairs: r=0.99968 max|d|=0.1006 mean|d|=0.0012 mean=0.159/0.158
+Qwen judge, sequential cache-crop vs full prompt on 120 pairs: r=0.99990 max|d|=0.0527 mean|d|=0.0009
+Qwen judge, sequential cache-crop vs batched cache on 120 pairs: r=0.99992 max|d|=0.0479
+Qwen2.5-3B judge (NF4), prefix-cached vs full prompt on 120 pairs: r=0.99918 max|d|=0.1035 mean|d|=0.0033

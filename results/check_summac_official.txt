@@ -1,0 +1,1 @@
+RESULT transformers 4.46.3 official-vs-ours n=400 r=0.99997 mean|d|=0.00307 max|d|=0.0190 n(|d|>.02)=0 sign flips=0

@@ -1,0 +1,4 @@
+tokenisation mismatches (prefix+suffix vs joint) in first 50: 0
+RESULT qwen_judge: v4 full-prompt vs stored n=200 r=0.9981 mean|d|=0.0071 max|d|=0.185 flips@.5=1
+tokenisation mismatches (prefix+suffix vs joint) in first 50: 0
+RESULT qwen_judge_7b: v4 full-prompt vs stored n=200 r=0.9983 mean|d|=0.0026 max|d|=0.206 flips@.5=1

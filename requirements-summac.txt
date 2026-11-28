@@ -1,0 +1,10 @@
+# separate environment for SummaC-ZS only: transformers 5.24 drops ALBERT segment ids and tokenizes some inputs differently
+-r requirements.txt
+torch==2.11.0
+transformers==4.46.3
+huggingface_hub==0.36.2
+tokenizers==0.20.3
+safetensors==0.8.0
+sentencepiece==0.2.3
+protobuf==7.36.2
+tqdm==4.70.1

@@ -1,0 +1,5 @@
+RESULT mc_roberta: tf4.46.3 fp32 vs stored n=400 r=0.99999 max|d|=0.0097 flips@.5=0
+RESULT mc_deberta: tf4.46.3 fp32 vs stored n=400 r=0.99991 max|d|=0.0392 flips@.5=0
+RESULT mc_ft5: tf4.46.3 fp32 vs stored n=400 r=0.99995 max|d|=0.0334 flips@.5=1
+RESULT factcg: tf4.46.3 fp32 vs stored n=400 r=0.99966 max|d|=0.0885 flips@.5=0
+RESULT alignscore: tf4.46.3 fp32 vs stored n=400 r=0.99997 max|d|=0.0156 flips@.5=0

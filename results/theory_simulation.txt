@@ -1,0 +1,14 @@
+Cor. (a), (b): simulated factor vs formula
+(0, 1, 0, 1, 0, 1, 0.5) raw cross 1.501 / 1.500 | raw self 1.998 / 2.000 | cal cross 0.751 / 0.750 | cal self 0.999 / 1.000
+(0.5, 1, 0.7, 0.8, 0.4, 1.2, 0.3) raw cross 1.287 / 1.288 | raw self 1.639 / 1.640 | cal cross 0.565 / 0.565 | cal self 0.861 / 0.861
+(0.2, 0.3, 0, 1, 0.3, 0.8, 0.6) raw cross 6.375 / 6.333 | raw self 12.181 / 12.111 | cal cross 0.964 / 0.957 | cal self 1.401 / 1.393
+(1, 1, 0.1, 0.5, 0.1, 0.5, 0.2) raw cross 1.051 / 1.050 | raw self 1.251 / 1.250 | cal cross 0.930 / 0.929 | cal self 1.107 / 1.106
+Cor. (c): covariance ratio vs formula; actual self factors; exact self gain (1-u)-(1-u)^K
+(1, 1, 1, 0.3, 0, 0) cov-ratio 0.919 / 0.919 | rate-matched self: cov 1.414 / 1/sqrt(rho) 1.414, actual R 1.357 | self gain 0.4843 / exact 0.4842
+(1, 1, 1, 0.3, -1, -0.5) cov-ratio 1.425 / 1.424 | rate-matched self: cov 1.415 / 1/sqrt(rho) 1.414, actual R 1.078 | self gain 0.1586 / exact 0.1586
+(1, 0.5, 1, 0.8, 0.8, 0.8) cov-ratio 1.164 / 1.162 | rate-matched self: cov 1.120 / 1/sqrt(rho) 1.118, actual R 1.205 | self gain 0.5491 / exact 0.5485
+(0.3, 1, 1, 0.5, 0, 0.1) cov-ratio 1.874 / 1.875 | rate-matched self: cov 3.486 / 1/sqrt(rho) 3.480, actual R 3.322 | self gain 0.4845 / exact 0.4849
+Prop. (rate matching): minimum rate-matched self factor over random, non-Gaussian score/label models (iid candidates)
+min (Delta_B - Delta_H) over 300 models: 0.0245 (theory: >= 0)
+Prediction 2 counterexample: rho=.5, K=16, human rate .82, share .10
+R(share .10) 4.03  R(rate-matched) 1.01  phi-ratio 0.67

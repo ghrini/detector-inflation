@@ -1,0 +1,6 @@
+bf16 vs fp32 agreement on 200 pairs (Pearson r, max |diff|, mean |diff|)
+mc_roberta   r=0.99998 max|d|=0.0101 mean|d|=0.0009
+mc_deberta   r=0.99999 max|d|=0.0076 mean|d|=0.0008
+mc_ft5       r=0.99997 max|d|=0.0239 mean|d|=0.0009
+factcg       r=0.99997 max|d|=0.0123 mean|d|=0.0014
+alignscore   r=0.99997 max|d|=0.0090 mean|d|=0.0008
